@@ -1,0 +1,20 @@
+{
+  "name": "soil_power_sensor_protobuf",
+  "package": "soil-power-sensor-protobuf",
+  "version": "1.0.0",
+  "title": "مكتبة soil_power_sensor_protobuf — مكتبة soil_power_sensor_protobuf للغة APL للغة APL",
+  "description": "مكتبة soil_power_sensor_protobuf للغة APL. كلمات عربية للغة APL تلف حزمة soil_power_sensor_protobuf.",
+  "entry": "soil_power_sensor_protobuf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "soil-power-sensor-protobuf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "soil_power_sensor_protobuf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-soil_power_sensor_protobuf"
+}
